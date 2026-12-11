@@ -27,11 +27,13 @@ function ResilientPhoto({
   alt,
   className,
   fallbackTitle,
+  priority = false,
 }: {
   src: string;
   alt: string;
   className?: string;
   fallbackTitle: string;
+  priority?: boolean;
 }) {
   const [failed, setFailed] = useState(false);
 
@@ -50,6 +52,9 @@ function ResilientPhoto({
     <img
       src={src}
       alt={alt}
+      loading={priority ? 'eager' : 'lazy'}
+      fetchPriority={priority ? 'high' : 'auto'}
+      decoding="async"
       referrerPolicy="no-referrer"
       onError={() => setFailed(true)}
       className={className}
@@ -138,9 +143,10 @@ export function LandingPage({
             {/* Right Media Carrier */}
             <div className="lg:col-span-6 relative rounded-xl overflow-hidden border border-white/15 min-h-[320px] lg:min-h-[460px]">
               <ResilientPhoto
-                src="/assets/aistudio/fach1_9ff8332a.jpeg"
+                src="/assets/web/hero-fleet.webp"
                 alt="Fach Movers uniformed crew hoisting a custom timber crate up the loading ramp of an enclosed box truck"
                 fallbackTitle="Fach Movers Enclosed Fleet & Crew"
+                priority
                 className="w-full h-full object-cover object-center lg:h-full"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0B1426]/90 via-[#0B1426]/30 to-transparent pointer-events-none" />
@@ -212,7 +218,7 @@ export function LandingPage({
           <article className="lg:col-span-7 bg-white border border-slate-200 rounded-xl overflow-hidden flex flex-col justify-between">
             <div className="aspect-[16/10] sm:aspect-[16/9] w-full overflow-hidden border-b border-slate-200">
               <ResilientPhoto
-                src="/assets/aistudio/fach2_f1e921f5.png"
+                src="/assets/web/residential-wrap.webp"
                 alt="Fach Movers uniformed specialists in white gloves stretch-wrapping a living room sofa beside branded moving cartons"
                 fallbackTitle="Residential & White-Glove Packing"
                 className="w-full h-full object-cover object-top"
@@ -254,7 +260,7 @@ export function LandingPage({
           <article className="lg:col-span-5 bg-white border border-slate-200 rounded-xl overflow-hidden flex flex-col justify-between">
             <div className="aspect-[4/3] w-full overflow-hidden border-b border-slate-200">
               <ResilientPhoto
-                src="/src/assets/images/service_corporate_office_1796992022035.jpg"
+                src="/assets/web/corporate-office.webp"
                 alt="Corporate office relocation using anti-static IT crates and labeled archive bins"
                 fallbackTitle="Corporate & IT Relocation"
                 className="w-full h-full object-cover"
@@ -296,7 +302,7 @@ export function LandingPage({
           <article className="lg:col-span-12 bg-white border border-slate-200 rounded-xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch">
             <div className="lg:col-span-6 aspect-[16/9] lg:aspect-auto overflow-hidden border-b lg:border-b-0 lg:border-r border-slate-200">
               <ResilientPhoto
-                src="/assets/aistudio/Fach-Photo-2_c0ab96e6.jpeg"
+                src="/assets/web/street-dispatch.webp"
                 alt="Fach Movers crew in high-visibility vests loading wrapped furniture and cartons into an enclosed box truck in Kenya"
                 fallbackTitle="Long-Distance Inter-County Transit"
                 className="w-full h-full object-cover object-center"
@@ -427,7 +433,7 @@ export function LandingPage({
             <div className="mt-6 rounded-xl overflow-hidden border border-slate-200 bg-white">
               <div className="aspect-[16/9] w-full overflow-hidden border-b border-slate-200">
                 <ResilientPhoto
-                  src="/assets/aistudio/fach_98dd46d6.png"
+                  src="/assets/web/crew-checklist.webp"
                   alt="Fach Movers crew lead reviewing the digital relocation inventory checklist with homeowners"
                   fallbackTitle="Crew Lead Inventory Verification"
                   className="w-full h-full object-cover object-top"
@@ -486,6 +492,66 @@ export function LandingPage({
                 Customer Portal
               </button>
             </div>
+          </div>
+        </div>
+
+        {/* Nationwide City Coverage Directory */}
+        <div className="mt-14 pt-12 border-t border-slate-200">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+            <div>
+              <p className="text-xs font-medium text-[#B45309] mb-1">
+                Nationwide Service Coverage · All 47 Counties
+              </p>
+              <h2 className="font-display text-2xl font-bold text-slate-900">
+                Dedicated Moving Routes Across Major Kenyan Cities
+              </h2>
+            </div>
+            <a
+              href="/best-movers-in-kenya"
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigatePath('/best-movers-in-kenya');
+              }}
+              className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#102A5C] hover:text-[#B45309] shrink-0"
+            >
+              Why Fach Ranks #1 in Kenya
+              <ArrowRight className="w-3.5 h-3.5" />
+            </a>
+          </div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
+            {[
+              { city: 'Nairobi Movers', sub: 'Westlands, Kilimani, Karen, Embakasi', path: '/movers-in-nairobi' },
+              { city: 'Mombasa Movers', sub: 'Nyali, Kizingo, Tudor, Bamburi', path: '/movers-in-mombasa' },
+              { city: 'Eldoret Movers', sub: 'Elgon View, Pioneer, Kapsoya, Annex', path: '/movers-in-eldoret' },
+              { city: 'Kisumu Movers', sub: 'Milimani, Riat Hills, Mamboleo, CBD', path: '/movers-in-kisumu' },
+              { city: 'Nakuru Movers', sub: 'Milimani, Section 58, Naka, London', path: '/movers-in-nakuru' },
+              { city: 'Kitengela Movers', sub: 'Milimani, Acacia, Athi River, Syokimau', path: '/movers-in-kitengela' },
+              { city: 'Thika & Ruiru Movers', sub: 'Section 9, Ngoingwa, Tatu City, Juja', path: '/movers-in-thika' },
+              { city: 'Nanyuki & Mt. Kenya', sub: 'Muthaiga, Likii, Nyeri & Meru', path: '/movers-in-nanyuki' },
+              { city: 'Naivasha Movers', sub: 'Moi South Lake, Kayole, Mirera', path: '/movers-in-naivasha' },
+              { city: 'Machakos Movers', sub: 'Miwani, Mutituni, Kangundo Rd', path: '/movers-in-machakos' },
+              { city: 'Kilifi & Malindi Movers', sub: 'Bofa Beach, Watamu, Casuarina', path: '/movers-in-kilifi' },
+              { city: 'Inter-County Freight', sub: 'All 47 Counties · Sealed Highway Runs', path: '/long-distance-movers-kenya' },
+            ].map((item) => (
+              <a
+                key={item.path}
+                href={item.path}
+                onClick={(e) => {
+                  e.preventDefault();
+                  onNavigatePath(item.path);
+                }}
+                className="bg-white border border-slate-200 hover:border-[#FFB400] rounded-xl p-4 transition-colors group"
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <span className="text-xs font-semibold text-slate-900 group-hover:text-[#102A5C]">
+                    {item.city}
+                  </span>
+                  <ArrowRight className="w-3.5 h-3.5 text-slate-400 group-hover:text-[#B45309] shrink-0" />
+                </div>
+                <p className="mt-1 text-[11px] text-slate-500 truncate">{item.sub}</p>
+              </a>
+            ))}
           </div>
         </div>
       </section>

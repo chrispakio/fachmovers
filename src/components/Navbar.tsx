@@ -32,8 +32,12 @@ export function Navbar({ currentPath, user, onNavigatePath }: NavbarProps) {
           className="flex items-center shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#102A5C] rounded"
         >
           <img
-            src="/assets/aistudio/FACH-MOVERS-LOGO_57529f48.png"
+            src="/assets/web/fach-logo.webp"
             alt="Fach Movers & Logistics Ltd"
+            width={160}
+            height={80}
+            fetchPriority="high"
+            decoding="async"
             className="h-11 w-auto object-contain"
           />
         </button>

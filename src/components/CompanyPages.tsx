@@ -45,8 +45,10 @@ export function AboutPage({
 
           <div className="lg:col-span-6 rounded-xl overflow-hidden border border-slate-200 min-h-[320px]">
             <img
-              src="/assets/aistudio/fach_98dd46d6.png"
+              src="/assets/web/crew-checklist.webp"
               alt="Fach Movers uniformed crew lead conducting a pre-move inventory check with clients"
+              fetchPriority="high"
+              decoding="async"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover object-top lg:h-full"
             />
@@ -87,8 +89,10 @@ export function AboutPage({
           <figure className="bg-white border border-slate-200 rounded-xl overflow-hidden">
             <div className="aspect-[16/10] w-full overflow-hidden border-b border-slate-200">
               <img
-                src="/assets/aistudio/Fach-Photo-2_c0ab96e6.jpeg"
+                src="/assets/web/street-dispatch.webp"
                 alt="Fach Movers high-visibility field crew loading wrapped household items into an enclosed truck"
+                loading="lazy"
+                decoding="async"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover object-center"
               />
@@ -102,8 +106,10 @@ export function AboutPage({
           <figure className="bg-white border border-slate-200 rounded-xl overflow-hidden">
             <div className="aspect-[16/10] w-full overflow-hidden border-b border-slate-200">
               <img
-                src="/assets/aistudio/fach2_f1e921f5.png"
+                src="/assets/web/residential-wrap.webp"
                 alt="Fach Movers white-glove crew stretch-wrapping living room upholstery"
+                loading="lazy"
+                decoding="async"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover object-top"
               />

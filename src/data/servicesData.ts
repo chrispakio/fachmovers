@@ -31,7 +31,7 @@ export const CORE_SERVICES: ServiceDetail[] = [
       'Complete white-glove household relocations across Nairobi, Mombasa, Kitengela, and all 47 Kenyan counties.',
     description:
       'Moving home should never mean broken glassware, scratched oak dining tables, or late trucks. Our vetted residential crews arrive with double-walled cartons, wardrobe boxes, quilted furniture blankets, and carpentry tools to pack, load, transport, and set up every room.',
-    imagePath: '/assets/aistudio/fach2_f1e921f5.png',
+    imagePath: '/assets/web/residential-wrap.webp',
     imageAlt: 'Fach Movers uniformed crew wrapping a residential sofa beside branded moving cartons',
     startingKes: 9500,
     crewRange: '3 – 8 uniformed movers',
@@ -83,7 +83,7 @@ export const CORE_SERVICES: ServiceDetail[] = [
       'Zero-downtime weekend and after-hours business migrations with IT crating and workstation indexing.',
     description:
       'Commercial downtime costs revenue. Fach Movers assigns a dedicated Move Project Manager to coordinate building management approvals, service-lift reservations, anti-static IT crating, and numbered workstation setup so your staff logs in seamlessly on Monday morning.',
-    imagePath: '/src/assets/images/service_corporate_office_1796992022035.jpg',
+    imagePath: '/assets/web/corporate-office.webp',
     imageAlt: 'Corporate office relocation with anti-static IT crates and rolling archive dollies',
     startingKes: 34000,
     crewRange: '6 – 16 commercial specialists',
@@ -135,7 +135,7 @@ export const CORE_SERVICES: ServiceDetail[] = [
       'Safe handling and hydraulic-ramp transport for heavy sofas, hardwood dining sets, pianos, and safes.',
     description:
       'Whether you purchased a solid mvule dining set, are transporting heirloom pieces between estates, or need showroom-to-client delivery, our rigging crew uses felt pads, corner protectors, and hydraulic tailgates to prevent joint stress or veneer scuffs.',
-    imagePath: '/assets/aistudio/Fach-Photo-2_c0ab96e6.jpeg',
+    imagePath: '/assets/web/street-dispatch.webp',
     imageAlt: 'Fach Movers crew loading a wrapped mattress and boxed furniture into an enclosed moving truck',
     startingKes: 9500,
     crewRange: '3 – 4 rigging specialists',
@@ -183,7 +183,7 @@ export const CORE_SERVICES: ServiceDetail[] = [
       'Dedicated and consolidated highway moving corridors connecting all 47 Kenyan counties.',
     description:
       'Cross-country moves demand weather-sealed cargo bays, experienced highway drivers, and reliable arrival timing. From Nairobi-to-Mombasa coastal moves to Rift Valley and Western Kenya relocations, your cargo is sealed at origin and tracked through your Customer Dashboard.',
-    imagePath: '/assets/aistudio/fach1_9ff8332a.jpeg',
+    imagePath: '/assets/web/hero-fleet.webp',
     imageAlt: 'Fach Movers long-haul enclosed container truck with loading ramp and uniformed crew',
     startingKes: 38000,
     crewRange: '4 – 6 highway crew',
@@ -231,7 +231,7 @@ export const CORE_SERVICES: ServiceDetail[] = [
       'Systematic room-by-room packing, fragile crating, and same-day unpacking with carton removal.',
     description:
       'Most moving damage happens inside poorly packed boxes. Our packing specialists use acid-free tissue for fine china, multi-layer bubble cushioning for electronics, upright wardrobe cartons for suits and dresses, and custom wooden crates for oversized mirrors or chandeliers.',
-    imagePath: '/assets/aistudio/fach_98dd46d6.png',
+    imagePath: '/assets/web/crew-checklist.webp',
     imageAlt: 'Fach Movers crew lead reviewing labeled double-walled packing cartons with homeowners',
     startingKes: 6500,
     crewRange: '2 – 5 packing specialists',
@@ -279,7 +279,7 @@ export const CORE_SERVICES: ServiceDetail[] = [
       'Dedicated and scheduled commercial freight haulage across Nairobi, Mombasa Port corridors, and upcountry.',
     description:
       'Beyond household moves, Fach Movers & Logistics Ltd operates scheduled B2B distribution, warehouse-to-branch stock replenishment, and contract vehicle dispatch from our Airport North Embakasi yard and Mombasa hubs.',
-    imagePath: '/assets/aistudio/Fach-Photo-2_c0ab96e6.jpeg',
+    imagePath: '/assets/web/street-dispatch.webp',
     imageAlt: 'Fach Movers logistics crew loading commercial cartons onto an enclosed box truck',
     startingKes: 18500,
     crewRange: 'Driver + 2 – 4 loaders',
@@ -327,7 +327,7 @@ export const CORE_SERVICES: ServiceDetail[] = [
       'End-to-end relocation for retail stores, medical clinics, laboratories, hospitality venues, and NGO offices.',
     description:
       'Commercial spaces combine delicate equipment, display shelving, POS terminals, and inventory stock. Our commercial teams coordinate mall management permits, night loading windows, and careful re-staging at your new storefront.',
-    imagePath: '/src/assets/images/service_corporate_office_1796992022035.jpg',
+    imagePath: '/assets/web/corporate-office.webp',
     imageAlt: 'Commercial relocation crates organized inside a modern building',
     startingKes: 38000,
     crewRange: '6 – 12 commercial movers',
@@ -375,7 +375,7 @@ export const CORE_SERVICES: ServiceDetail[] = [
       'Bespoke rigging, custom timber crating, and climate-controlled interim storage for high-value items.',
     description:
       'Standard movers turn away grand pianos, 400kg fireproof safes, marble dining slabs, and museum-grade art collections. Fach Movers deploys trained rigging technicians, hydraulic hoists, custom timber crates, and monitored Embakasi storage vaults.',
-    imagePath: '/assets/aistudio/fach1_9ff8332a.jpeg',
+    imagePath: '/assets/web/hero-fleet.webp',
     imageAlt: 'Specialised Fach Movers rigging crew hoisting a timber crate onto an enclosed box truck ramp',
     startingKes: 22000,
     crewRange: '4 – 6 rigging technicians',

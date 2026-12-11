@@ -295,17 +295,22 @@ export async function adminUpdateDispatch(
     crewLeadName: string;
     vehiclePlate: string;
     hubAssigned: HubName;
+    depositPaidKes?: number;
   }
 ): Promise<void> {
   const path = `bookings/${bookingId}`;
   try {
-    await updateDoc(doc(db, 'bookings', bookingId), {
+    const payload: Record<string, unknown> = {
       status: updates.status,
       crewLeadName: clampText(updates.crewLeadName, 80),
       vehiclePlate: clampText(updates.vehiclePlate, 24),
       hubAssigned: updates.hubAssigned,
       updatedAt: serverTimestamp(),
-    });
+    };
+    if (typeof updates.depositPaidKes === 'number' && !Number.isNaN(updates.depositPaidKes)) {
+      payload.depositPaidKes = Math.min(15000000, Math.max(0, Math.round(updates.depositPaidKes)));
+    }
+    await updateDoc(doc(db, 'bookings', bookingId), payload);
   } catch (error) {
     handleFirestoreError(error, OperationType.UPDATE, path);
   }
@@ -417,13 +422,33 @@ export function subscribeAllBookingsAdmin(
   onData: (bookings: MoveBooking[]) => void
 ): () => void {
   const path = 'bookings';
-  const q = query(collection(db, path), orderBy('createdAt', 'desc'), limit(40));
+  const q = query(collection(db, path), orderBy('createdAt', 'desc'), limit(250));
   return onSnapshot(
     q,
     (snapshot) => {
       const items = snapshot.docs.map((d) => ({
         id: d.id,
         ...(d.data() as Omit<MoveBooking, 'id'>),
+      }));
+      onData(items);
+    },
+    (error) => {
+      handleFirestoreError(error, OperationType.LIST, path);
+    }
+  );
+}
+
+export function subscribeAllQuotesAdmin(
+  onData: (quotes: SavedQuote[]) => void
+): () => void {
+  const path = 'quotes';
+  const q = query(collection(db, path), orderBy('createdAt', 'desc'), limit(150));
+  return onSnapshot(
+    q,
+    (snapshot) => {
+      const items = snapshot.docs.map((d) => ({
+        id: d.id,
+        ...(d.data() as Omit<SavedQuote, 'id'>),
       }));
       onData(items);
     },

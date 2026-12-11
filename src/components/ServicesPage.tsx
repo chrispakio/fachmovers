@@ -96,6 +96,8 @@ export function ServicesPage({
               <img
                 src={detail.imagePath}
                 alt={detail.imageAlt}
+                fetchPriority="high"
+                decoding="async"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover object-top lg:h-full"
               />
@@ -205,6 +207,8 @@ export function ServicesPage({
                   <img
                     src={svc.imagePath}
                     alt={svc.imageAlt}
+                    loading="lazy"
+                    decoding="async"
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover object-top"
                   />

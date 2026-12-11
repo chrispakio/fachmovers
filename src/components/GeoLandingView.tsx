@@ -184,6 +184,45 @@ export function GeoLandingView({
           </div>
         </div>
       </section>
+
+      {/* Kenyan City Cross-Navigation */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+        <div className="bg-white border border-slate-200 rounded-xl p-6">
+          <h2 className="text-xs font-semibold text-slate-900 mb-3">
+            Explore Fach Movers Across Other Kenyan Cities
+          </h2>
+          <div className="flex flex-wrap gap-x-5 gap-y-2 text-xs">
+            {[
+              { label: 'Best Movers in Kenya', path: '/best-movers-in-kenya' },
+              { label: 'Nairobi', path: '/movers-in-nairobi' },
+              { label: 'Mombasa', path: '/movers-in-mombasa' },
+              { label: 'Eldoret', path: '/movers-in-eldoret' },
+              { label: 'Kisumu', path: '/movers-in-kisumu' },
+              { label: 'Nakuru', path: '/movers-in-nakuru' },
+              { label: 'Kitengela', path: '/movers-in-kitengela' },
+              { label: 'Thika & Ruiru', path: '/movers-in-thika' },
+              { label: 'Naivasha', path: '/movers-in-naivasha' },
+              { label: 'Nanyuki & Nyeri', path: '/movers-in-nanyuki' },
+              { label: 'Machakos', path: '/movers-in-machakos' },
+              { label: 'Kilifi & Malindi', path: '/movers-in-kilifi' },
+            ]
+              .filter((c) => c.path !== `/${page.slug}`)
+              .map((c) => (
+                <a
+                  key={c.path}
+                  href={c.path}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigatePath(c.path);
+                  }}
+                  className="text-[#102A5C] hover:text-[#B45309] font-medium underline-offset-2 hover:underline"
+                >
+                  {c.label}
+                </a>
+              ))}
+          </div>
+        </div>
+      </section>
     </div>
   );
 }

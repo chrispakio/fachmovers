@@ -54,6 +54,7 @@ interface CustomerDashboardProps {
   onStartNewBooking: () => void;
   onConvertQuoteToBooking: (quote: SavedQuote) => void;
   onOpenCalculator: () => void;
+  onOpenAdminPortal?: () => void;
   initialHighlightRef?: string | null;
 }
 
@@ -88,6 +89,7 @@ export function CustomerDashboard({
   onStartNewBooking,
   onConvertQuoteToBooking,
   onOpenCalculator,
+  onOpenAdminPortal,
   initialHighlightRef,
 }: CustomerDashboardProps) {
   const [activeTab, setActiveTab] = useState<DashboardTab>('overview');
@@ -440,6 +442,16 @@ export function CustomerDashboard({
           </div>
 
           <div className="flex items-center gap-2.5">
+            {isAdmin && onOpenAdminPortal && (
+              <button
+                type="button"
+                onClick={onOpenAdminPortal}
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-semibold text-[#0B1426] bg-[#FFB400] rounded-lg hover:bg-[#FFC233] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+              >
+                <Shield className="w-3.5 h-3.5" />
+                Open Admin Portal
+              </button>
+            )}
             <button
               type="button"
               onClick={onOpenCalculator}
@@ -1093,13 +1105,25 @@ export function CustomerDashboard({
           {/* OPERATIONS DISPATCH TAB (ADMIN ONLY) */}
           {activeTab === 'dispatch' && isAdmin && (
             <div className="bg-white border border-slate-200 rounded-xl p-6 space-y-5">
-              <div>
-                <h2 className="font-display text-xl font-bold text-slate-900">
-                  Operations Dispatch Console
-                </h2>
-                <p className="mt-1 text-xs text-slate-500">
-                  Assign crew leads, vehicle registration plates, and advance active relocation statuses.
-                </p>
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <h2 className="font-display text-xl font-bold text-slate-900">
+                    Operations Dispatch Console
+                  </h2>
+                  <p className="mt-1 text-xs text-slate-500">
+                    Assign crew leads, vehicle registration plates, and advance active relocation statuses.
+                  </p>
+                </div>
+                {onOpenAdminPortal && (
+                  <button
+                    type="button"
+                    onClick={onOpenAdminPortal}
+                    className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-[#0B1426] bg-[#FFB400] rounded-lg hover:bg-[#FFC233] cursor-pointer"
+                  >
+                    Full Admin Orders Portal
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </button>
+                )}
               </div>
 
               {adminBookings.length === 0 ? (
