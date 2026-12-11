@@ -27,7 +27,7 @@ export function SiteFooter({ onNavigatePath }: SiteFooterProps) {
             <p className="text-xs text-slate-600 leading-relaxed max-w-sm">
               Licensed Kenyan residential, corporate, and long-distance moving carrier operating hydraulic-tailgate enclosed trucks across Nairobi, Mombasa, Kitengela, and all 47 counties.
             </p>
-            <div className="pt-2 text-xs text-[#0044b8] font-semibold space-y-1 font-mono tabular-nums">
+            <div className="pt-2 text-xs text-[#102A5C] font-semibold space-y-1 font-mono tabular-nums">
               <div>+254 704 440 831</div>
               <div className="font-sans text-slate-700 font-medium">info@fachmovers.com</div>
             </div>

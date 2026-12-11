@@ -35,7 +35,7 @@ export function ServicesPage({
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
             <div className="lg:col-span-6 flex flex-col justify-between">
               <div>
-                <p className="text-xs font-medium text-[#c24e00] mb-2">
+                <p className="text-xs font-medium text-[#B45309] mb-2">
                   {detail.code}. {detail.kicker}
                 </p>
                 <h1 className="font-display text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 [text-wrap:balance]">
@@ -74,7 +74,7 @@ export function ServicesPage({
                     onClick={() =>
                       onStartQuoteForService(detail.quoteServiceType, detail.quotePropertySize)
                     }
-                    className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#0044b8] rounded-lg hover:bg-[#00338f] transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#102A5C] rounded-lg hover:bg-[#0B1E44] transition-colors cursor-pointer"
                   >
                     Calculate Instant Quote
                     <ArrowRight className="w-4 h-4" />
@@ -84,7 +84,7 @@ export function ServicesPage({
                     onClick={() =>
                       onBookService(detail.quoteServiceType, detail.quotePropertySize)
                     }
-                    className="px-5 py-3 text-sm font-semibold text-[#081e47] bg-[#ff981a] rounded-lg hover:bg-[#ffaa3b] transition-colors cursor-pointer"
+                    className="px-5 py-3 text-sm font-semibold text-[#0B1426] bg-[#FFB400] rounded-lg hover:bg-[#FFC233] transition-colors cursor-pointer"
                   >
                     Book This Division
                   </button>
@@ -112,7 +112,7 @@ export function ServicesPage({
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {detail.deliverables.map((item) => (
                 <div key={item.title} className="flex items-start gap-3">
-                  <CheckCircle2 className="w-5 h-5 text-[#ea6400] shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-5 h-5 text-[#D97706] shrink-0 mt-0.5" />
                   <div>
                     <h3 className="text-sm font-semibold text-slate-900">{item.title}</h3>
                     <p className="mt-1 text-xs text-slate-600 leading-relaxed">{item.detail}</p>
@@ -132,7 +132,7 @@ export function ServicesPage({
             <div className="divide-y divide-slate-200">
               {detail.processSteps.map((st) => (
                 <div key={st.step} className="py-4 first:pt-0 last:pb-0 flex gap-4">
-                  <span className="font-mono tabular-nums text-xs font-semibold text-[#c24e00] pt-0.5">
+                  <span className="font-mono tabular-nums text-xs font-semibold text-[#B45309] pt-0.5">
                     {st.step}
                   </span>
                   <div>
@@ -167,7 +167,7 @@ export function ServicesPage({
               <button
                 type="button"
                 onClick={() => onNavigatePath('/pricing')}
-                className="text-xs font-semibold text-slate-900 hover:text-[#0044b8] cursor-pointer"
+                className="text-xs font-semibold text-slate-900 hover:text-[#102A5C] cursor-pointer"
               >
                 View Full Rate Card
               </button>
@@ -183,7 +183,7 @@ export function ServicesPage({
     <div className="bg-slate-50 min-h-[calc(100vh-4rem)] py-12 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
         <div className="max-w-2xl mb-12">
-          <p className="text-xs font-medium text-[#c24e00] mb-2">
+          <p className="text-xs font-medium text-[#B45309] mb-2">
             Eight Specialized Divisions
           </p>
           <h1 className="font-display text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 [text-wrap:balance]">
@@ -230,7 +230,7 @@ export function ServicesPage({
                   <button
                     type="button"
                     onClick={() => onNavigatePath(`/services/${svc.slug}`)}
-                    className="text-xs font-semibold text-slate-900 hover:text-[#0044b8] cursor-pointer"
+                    className="text-xs font-semibold text-slate-900 hover:text-[#102A5C] cursor-pointer"
                   >
                     Inspect Division
                   </button>
@@ -239,7 +239,7 @@ export function ServicesPage({
                     onClick={() =>
                       onStartQuoteForService(svc.quoteServiceType, svc.quotePropertySize)
                     }
-                    className="inline-flex items-center gap-1 text-xs font-semibold text-[#c24e00] hover:text-[#ea6400] cursor-pointer"
+                    className="inline-flex items-center gap-1 text-xs font-semibold text-[#B45309] hover:text-[#D97706] cursor-pointer"
                   >
                     Quote <ArrowRight className="w-3.5 h-3.5" />
                   </button>

@@ -40,7 +40,7 @@ function ResilientPhoto({
       <div
         className={`bg-gradient-to-br from-slate-800 via-slate-900 to-slate-950 flex flex-col items-center justify-center p-8 text-center ${className || ''}`}
       >
-        <Truck className="w-10 h-10 text-[#ff981a] mb-3" />
+        <Truck className="w-10 h-10 text-[#FFB400] mb-3" />
         <span className="text-sm font-medium text-slate-200">{fallbackTitle}</span>
       </div>
     );
@@ -98,94 +98,97 @@ export function LandingPage({
   return (
     <div className="bg-slate-50 text-slate-900">
       {/* Hero Section */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-14 lg:pt-14 lg:pb-16">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
-          {/* Left Proposition */}
-          <div className="lg:col-span-6 flex flex-col justify-between py-2">
-            <div>
-              <p className="text-xs font-medium text-slate-500 mb-4">
-                Nairobi · Mombasa · Kitengela · Licensed Kenyan Freight & Relocation Carrier
-              </p>
-              <h1 className="font-display text-[clamp(2.25rem,4vw,3.75rem)] font-bold tracking-tight leading-[1.06] text-slate-900 [text-wrap:balance]">
-                Relocation engineered for zero damage and exact arrival.
-              </h1>
-              <p className="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
-                Fach Movers & Logistics handles residential villas, corporate offices, and cross-county freight across Kenya using hydraulic-tailgate enclosed trucks, quilted blanket protection, and real-time move tracking.
-              </p>
+      <section className="bg-[#0B1426] text-white border-b border-[#16284A]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-14 lg:pt-14 lg:pb-16">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
+            {/* Left Proposition */}
+            <div className="lg:col-span-6 flex flex-col justify-between py-2">
+              <div>
+                <p className="text-xs font-medium text-[#FFB400] mb-4">
+                  Nairobi · Mombasa · Kitengela · Licensed Kenyan Freight & Relocation Carrier
+                </p>
+                <h1 className="font-display text-[clamp(2.25rem,4vw,3.75rem)] font-bold tracking-tight leading-[1.06] text-white [text-wrap:balance]">
+                  Relocation engineered for{' '}
+                  <span className="text-[#FFB400]">zero damage and exact arrival.</span>
+                </h1>
+                <p className="mt-5 text-base sm:text-lg text-slate-300 leading-relaxed max-w-xl">
+                  Fach Movers & Logistics handles residential villas, corporate offices, and cross-county freight across Kenya using hydraulic-tailgate enclosed trucks, quilted blanket protection, and real-time move tracking.
+                </p>
+              </div>
+
+              <div className="mt-8 pt-6 border-t border-white/15 flex flex-wrap items-center gap-4">
+                <button
+                  type="button"
+                  onClick={scrollToCalculator}
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-semibold text-[#0B1426] bg-[#FFB400] rounded-lg hover:bg-[#FFC233] transition-colors cursor-pointer whitespace-nowrap shrink-0"
+                >
+                  Calculate Instant Quote
+                  <ArrowRight className="w-4 h-4" />
+                </button>
+                <button
+                  type="button"
+                  onClick={onOpenDashboard}
+                  className="inline-flex items-center justify-center gap-2 px-5 py-3.5 text-sm font-semibold text-white border border-white/25 rounded-lg hover:bg-white/10 transition-colors cursor-pointer whitespace-nowrap shrink-0"
+                >
+                  {user ? 'Open Customer Dashboard' : 'Track an Existing Move'}
+                </button>
+              </div>
             </div>
 
-            <div className="mt-8 pt-6 border-t border-slate-200 flex flex-wrap items-center gap-4">
-              <button
-                type="button"
-                onClick={scrollToCalculator}
-                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-semibold text-white bg-[#0044b8] rounded-lg hover:bg-[#00338f] transition-colors cursor-pointer whitespace-nowrap shrink-0"
-              >
-                Calculate Instant Quote
-                <ArrowRight className="w-4 h-4" />
-              </button>
-              <button
-                type="button"
-                onClick={onOpenDashboard}
-                className="inline-flex items-center justify-center gap-2 px-4 py-3 text-sm font-semibold text-slate-700 hover:text-slate-900 transition-colors cursor-pointer whitespace-nowrap shrink-0"
-              >
-                {user ? 'Open Customer Dashboard' : 'Track an Existing Move'}
-              </button>
+            {/* Right Media Carrier */}
+            <div className="lg:col-span-6 relative rounded-xl overflow-hidden border border-white/15 min-h-[320px] lg:min-h-[460px]">
+              <ResilientPhoto
+                src="/assets/aistudio/fach1_9ff8332a.jpeg"
+                alt="Fach Movers uniformed crew hoisting a custom timber crate up the loading ramp of an enclosed box truck"
+                fallbackTitle="Fach Movers Enclosed Fleet & Crew"
+                className="w-full h-full object-cover object-center lg:h-full"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0B1426]/90 via-[#0B1426]/30 to-transparent pointer-events-none" />
+              <div className="absolute bottom-0 inset-x-0 p-6 text-white">
+                <p className="text-xs font-medium text-[#FFB400]">
+                  Hydraulic-Tailgate Enclosed Fleet · GPS Tracked
+                </p>
+                <p className="mt-1 text-sm text-slate-200 max-w-md">
+                  Weather-sealed box trucks with custom strapping rails, clean moving blankets, and vetted uniformed teams.
+                </p>
+              </div>
             </div>
           </div>
 
-          {/* Right Media Carrier */}
-          <div className="lg:col-span-6 relative rounded-xl overflow-hidden border border-slate-200 min-h-[320px] lg:min-h-[460px]">
-            <ResilientPhoto
-              src="/assets/aistudio/fach1_9ff8332a.jpeg"
-              alt="Fach Movers uniformed crew hoisting a custom timber crate up the loading ramp of an enclosed box truck"
-              fallbackTitle="Fach Movers Enclosed Fleet & Crew"
-              className="w-full h-full object-cover object-center lg:h-full"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent pointer-events-none" />
-            <div className="absolute bottom-0 inset-x-0 p-6 text-white">
-              <p className="text-xs font-medium text-[#ff981a]">
-                Hydraulic-Tailgate Enclosed Fleet · GPS Tracked
-              </p>
-              <p className="mt-1 text-sm text-slate-100 max-w-md">
-                Weather-sealed box trucks with custom strapping rails, clean moving blankets, and vetted uniformed teams.
+          {/* Full-Width 4-Column Proof Strip */}
+          <div className="mt-10 grid grid-cols-2 lg:grid-cols-4 border border-white/15 bg-[#101E38] rounded-xl divide-y sm:divide-y-0 sm:divide-x divide-white/15">
+            <div className="p-5 sm:p-6">
+              <div className="font-display text-2xl sm:text-3xl font-bold font-mono tabular-nums text-[#FFB400]">
+                12,400+
+              </div>
+              <p className="mt-1 text-xs text-slate-300">
+                Completed residential & corporate moves since 2018
               </p>
             </div>
-          </div>
-        </div>
-
-        {/* Full-Width 4-Column Proof Strip */}
-        <div className="mt-10 grid grid-cols-2 lg:grid-cols-4 border border-slate-200 bg-white rounded-xl divide-y sm:divide-y-0 sm:divide-x divide-slate-200">
-          <div className="p-5 sm:p-6">
-            <div className="font-display text-2xl sm:text-3xl font-bold font-mono tabular-nums text-slate-900">
-              12,400+
+            <div className="p-5 sm:p-6">
+              <div className="font-display text-2xl sm:text-3xl font-bold font-mono tabular-nums text-white">
+                4 Hubs
+              </div>
+              <p className="mt-1 text-xs text-slate-300">
+                Westlands, Embakasi, Mombasa & Kitengela dispatch yards
+              </p>
             </div>
-            <p className="mt-1 text-xs text-slate-600">
-              Completed residential & corporate moves since 2018
-            </p>
-          </div>
-          <div className="p-5 sm:p-6">
-            <div className="font-display text-2xl sm:text-3xl font-bold font-mono tabular-nums text-slate-900">
-              4 Hubs
+            <div className="p-5 sm:p-6">
+              <div className="font-display text-2xl sm:text-3xl font-bold font-mono tabular-nums text-[#FFB400]">
+                99.4%
+              </div>
+              <p className="mt-1 text-xs text-slate-300">
+                Zero-claim transit rate with full goods-in-transit cover
+              </p>
             </div>
-            <p className="mt-1 text-xs text-slate-600">
-              Westlands, Embakasi, Mombasa & Kitengela dispatch yards
-            </p>
-          </div>
-          <div className="p-5 sm:p-6">
-            <div className="font-display text-2xl sm:text-3xl font-bold font-mono tabular-nums text-slate-900">
-              99.4%
+            <div className="p-5 sm:p-6">
+              <div className="font-display text-2xl sm:text-3xl font-bold font-mono tabular-nums text-white">
+                47 Counties
+              </div>
+              <p className="mt-1 text-xs text-slate-300">
+                Dedicated intra-city and long-distance highway coverage
+              </p>
             </div>
-            <p className="mt-1 text-xs text-slate-600">
-              Zero-claim transit rate with full goods-in-transit cover
-            </p>
-          </div>
-          <div className="p-5 sm:p-6">
-            <div className="font-display text-2xl sm:text-3xl font-bold font-mono tabular-nums text-slate-900">
-              47 Counties
-            </div>
-            <p className="mt-1 text-xs text-slate-600">
-              Dedicated intra-city and long-distance highway coverage
-            </p>
           </div>
         </div>
       </section>
@@ -193,7 +196,7 @@ export function LandingPage({
       {/* Section 01: Core Capabilities (Asymmetric Bento Grid) */}
       <section id="services" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="max-w-2xl mb-10">
-          <p className="text-xs font-medium text-[#c24e00] mb-2">
+          <p className="text-xs font-medium text-[#B45309] mb-2">
             01. Relocation Capabilities
           </p>
           <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 [text-wrap:balance]">
@@ -238,7 +241,7 @@ export function LandingPage({
                 <button
                   type="button"
                   onClick={() => onSelectServiceAndQuote('residential')}
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-900 hover:text-[#0044b8] transition-colors cursor-pointer whitespace-nowrap"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-900 hover:text-[#102A5C] transition-colors cursor-pointer whitespace-nowrap"
                 >
                   Estimate Home Move
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -280,7 +283,7 @@ export function LandingPage({
                 <button
                   type="button"
                   onClick={() => onSelectServiceAndQuote('corporate')}
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-900 hover:text-[#0044b8] transition-colors cursor-pointer whitespace-nowrap"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-900 hover:text-[#102A5C] transition-colors cursor-pointer whitespace-nowrap"
                 >
                   Estimate Office Move
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -340,7 +343,7 @@ export function LandingPage({
                 <button
                   type="button"
                   onClick={() => onSelectServiceAndQuote('long_distance')}
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-900 hover:text-[#0044b8] transition-colors cursor-pointer whitespace-nowrap"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-900 hover:text-[#102A5C] transition-colors cursor-pointer whitespace-nowrap"
                 >
                   Calculate Highway Quote
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -365,7 +368,7 @@ export function LandingPage({
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
           {/* Hubs */}
           <div className="lg:col-span-5">
-            <p className="text-xs font-medium text-[#c24e00] mb-2">
+            <p className="text-xs font-medium text-[#B45309] mb-2">
               03. Physical Dispatch Network
             </p>
             <h2 className="font-display text-3xl font-bold tracking-tight text-slate-900 [text-wrap:balance]">
@@ -387,7 +390,7 @@ export function LandingPage({
                         {hub.name}
                       </h3>
                       <p className="text-xs text-slate-600 mt-0.5 flex items-center gap-1.5">
-                        <MapPin className="w-3.5 h-3.5 text-[#c24e00] shrink-0" />
+                        <MapPin className="w-3.5 h-3.5 text-[#B45309] shrink-0" />
                         {hub.address}
                       </p>
                     </div>
@@ -399,9 +402,9 @@ export function LandingPage({
               ))}
             </div>
 
-            <div className="mt-6 bg-[#081e47] text-white rounded-xl p-5 flex items-center justify-between gap-4">
+            <div className="mt-6 bg-[#0B1426] text-white rounded-xl p-5 flex items-center justify-between gap-4">
               <div>
-                <p className="text-xs text-[#ff981a] font-medium">
+                <p className="text-xs text-[#FFB400] font-medium">
                   24/7 Dispatch & Survey Desk
                 </p>
                 <p className="mt-1 text-base font-mono tabular-nums font-semibold">
@@ -409,13 +412,13 @@ export function LandingPage({
                 </p>
                 <p className="text-xs text-slate-400">info@fachmovers.com</p>
               </div>
-              <Phone className="w-6 h-6 text-[#ff981a] shrink-0" />
+              <Phone className="w-6 h-6 text-[#FFB400] shrink-0" />
             </div>
           </div>
 
           {/* Client Outcomes */}
           <div className="lg:col-span-7">
-            <p className="text-xs font-medium text-[#c24e00] mb-2">
+            <p className="text-xs font-medium text-[#B45309] mb-2">
               Verified Relocation Outcomes
             </p>
             <h2 className="font-display text-3xl font-bold tracking-tight text-slate-900 [text-wrap:balance]">
@@ -434,7 +437,7 @@ export function LandingPage({
                 <span className="font-medium text-slate-900">
                   Pre-Move & Post-Unload Inventory Sign-Off
                 </span>
-                <span className="font-mono text-[11px] text-[#c24e00] font-medium shrink-0">
+                <span className="font-mono text-[11px] text-[#B45309] font-medium shrink-0">
                   Zero-Dispute Handover
                 </span>
               </div>
@@ -477,7 +480,7 @@ export function LandingPage({
               <button
                 type="button"
                 onClick={onOpenDashboard}
-                className="inline-flex items-center justify-center gap-2 px-4 py-2.5 text-xs font-semibold text-white bg-[#0044b8] rounded-lg hover:bg-[#00338f] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                className="inline-flex items-center justify-center gap-2 px-4 py-2.5 text-xs font-semibold text-white bg-[#102A5C] rounded-lg hover:bg-[#0B1E44] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
               >
                 <Building2 className="w-3.5 h-3.5" />
                 Customer Portal

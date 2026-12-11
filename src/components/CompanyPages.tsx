@@ -13,7 +13,7 @@ export function AboutPage({
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
           <div className="lg:col-span-6 flex flex-col justify-between">
             <div>
-              <p className="text-xs font-medium text-[#c24e00] mb-2">
+              <p className="text-xs font-medium text-[#B45309] mb-2">
                 About Fach Movers & Logistics Ltd
               </p>
               <h1 className="font-display text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 [text-wrap:balance]">
@@ -28,7 +28,7 @@ export function AboutPage({
               <button
                 type="button"
                 onClick={() => onNavigatePath('/quote')}
-                className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#0044b8] rounded-lg hover:bg-[#00338f] cursor-pointer"
+                className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#102A5C] rounded-lg hover:bg-[#0B1E44] cursor-pointer"
               >
                 Calculate Instant Quote
                 <ArrowRight className="w-4 h-4" />
@@ -73,7 +73,7 @@ export function AboutPage({
             },
           ].map((pillar) => (
             <div key={pillar.code} className="bg-white border border-slate-200 rounded-xl p-6">
-              <span className="font-mono text-xs font-semibold text-[#c24e00]">{pillar.code}</span>
+              <span className="font-mono text-xs font-semibold text-[#B45309]">{pillar.code}</span>
               <h2 className="mt-2 font-display text-xl font-bold text-slate-900">
                 {pillar.title}
               </h2>
@@ -163,7 +163,7 @@ export function ContactPage({
         {/* Left Info */}
         <div className="lg:col-span-5 space-y-6">
           <div>
-            <p className="text-xs font-medium text-[#c24e00] mb-2">
+            <p className="text-xs font-medium text-[#B45309] mb-2">
               Dispatch & Survey Desk
             </p>
             <h1 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 [text-wrap:balance]">
@@ -174,9 +174,9 @@ export function ContactPage({
             </p>
           </div>
 
-          <div className="bg-[#081e47] text-white rounded-xl p-6 space-y-4">
+          <div className="bg-[#0B1426] text-white rounded-xl p-6 space-y-4">
             <div className="flex items-center gap-3">
-              <Phone className="w-5 h-5 text-[#ff981a] shrink-0" />
+              <Phone className="w-5 h-5 text-[#FFB400] shrink-0" />
               <div>
                 <div className="text-xs text-slate-300">24/7 Helpline & WhatsApp</div>
                 <div className="text-base font-mono tabular-nums font-semibold">
@@ -185,7 +185,7 @@ export function ContactPage({
               </div>
             </div>
             <div className="flex items-center gap-3">
-              <Mail className="w-5 h-5 text-[#ff981a] shrink-0" />
+              <Mail className="w-5 h-5 text-[#FFB400] shrink-0" />
               <div>
                 <div className="text-xs text-slate-300">Official Dispatch Email</div>
                 <div className="text-sm font-medium">info@fachmovers.com</div>
@@ -197,7 +197,7 @@ export function ContactPage({
             {HUB_DETAILS.map((h) => (
               <div key={h.name} className="bg-white border border-slate-200 rounded-xl p-4">
                 <div className="flex items-start gap-2.5">
-                  <MapPin className="w-4 h-4 text-[#c24e00] shrink-0 mt-0.5" />
+                  <MapPin className="w-4 h-4 text-[#B45309] shrink-0 mt-0.5" />
                   <div>
                     <h2 className="text-sm font-semibold text-slate-900">{h.name}</h2>
                     <p className="text-xs text-slate-600">{h.address}</p>
@@ -229,7 +229,7 @@ export function ContactPage({
                 <button
                   type="button"
                   onClick={() => onNavigatePath('/quote')}
-                  className="px-5 py-2.5 text-xs font-semibold text-white bg-[#0044b8] rounded-lg hover:bg-[#00338f] cursor-pointer"
+                  className="px-5 py-2.5 text-xs font-semibold text-white bg-[#102A5C] rounded-lg hover:bg-[#0B1E44] cursor-pointer"
                 >
                   Calculate Instant Quote
                 </button>
@@ -324,7 +324,7 @@ export function ContactPage({
                 </div>
                 <button
                   type="submit"
-                  className="px-6 py-3 text-sm font-semibold text-white bg-[#0044b8] rounded-lg hover:bg-[#00338f] cursor-pointer"
+                  className="px-6 py-3 text-sm font-semibold text-white bg-[#102A5C] rounded-lg hover:bg-[#0B1E44] cursor-pointer"
                 >
                   Submit Inquiry
                 </button>

@@ -129,7 +129,7 @@ export function QuoteCalculator({
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
           <div className="max-w-2xl">
-            <p className="text-xs font-medium text-[#c24e00] mb-2">
+            <p className="text-xs font-medium text-[#B45309] mb-2">
               02. Transparent Kenya Rate Engine
             </p>
             <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 [text-wrap:balance]">
@@ -181,7 +181,7 @@ export function QuoteCalculator({
                       }}
                       className={`text-left p-4 rounded-lg border transition-colors cursor-pointer ${
                         active
-                          ? 'bg-white border-[#0044b8] ring-1 ring-[#0044b8]'
+                          ? 'bg-white border-[#102A5C] ring-1 ring-[#102A5C]'
                           : 'bg-white border-slate-200 hover:border-slate-300'
                       }`}
                     >
@@ -189,7 +189,7 @@ export function QuoteCalculator({
                         <span className="text-sm font-semibold text-slate-900">
                           {meta.label}
                         </span>
-                        {active && <Check className="w-4 h-4 text-[#ea6400] shrink-0" />}
+                        {active && <Check className="w-4 h-4 text-[#D97706] shrink-0" />}
                       </div>
                       <p className="mt-1 text-xs text-slate-500 leading-relaxed">
                         {meta.summary}
@@ -228,7 +228,7 @@ export function QuoteCalculator({
                         });
                         setSavedRef(null);
                       }}
-                      className="mt-1.5 block w-full h-11 px-3 bg-white border border-slate-300 rounded-lg text-sm text-slate-900 focus:outline-none focus:border-[#0044b8]"
+                      className="mt-1.5 block w-full h-11 px-3 bg-white border border-slate-300 rounded-lg text-sm text-slate-900 focus:outline-none focus:border-[#102A5C]"
                     >
                       {KENYA_CITIES.map((city) => (
                         <option key={city.name} value={city.name}>
@@ -245,7 +245,7 @@ export function QuoteCalculator({
                       value={quoteInput.originArea}
                       onChange={(e) => updateField('originArea', e.target.value)}
                       placeholder="e.g. Westlands, Brookside Drive"
-                      className="mt-1.5 block w-full h-11 px-3 bg-white border border-slate-300 rounded-lg text-sm text-slate-900 focus:outline-none focus:border-[#0044b8]"
+                      className="mt-1.5 block w-full h-11 px-3 bg-white border border-slate-300 rounded-lg text-sm text-slate-900 focus:outline-none focus:border-[#102A5C]"
                     />
                   </label>
                   <div className="flex flex-wrap gap-1.5">
@@ -256,7 +256,7 @@ export function QuoteCalculator({
                         onClick={() => updateField('originArea', area)}
                         className={`px-2 py-1 text-xs rounded border transition-colors cursor-pointer ${
                           quoteInput.originArea === area
-                            ? 'bg-[#0044b8] text-white border-[#0044b8]'
+                            ? 'bg-[#102A5C] text-white border-[#102A5C]'
                             : 'bg-white text-slate-600 border-slate-200 hover:border-slate-300'
                         }`}
                       >
@@ -282,7 +282,7 @@ export function QuoteCalculator({
                         });
                         setSavedRef(null);
                       }}
-                      className="mt-1.5 block w-full h-11 px-3 bg-white border border-slate-300 rounded-lg text-sm text-slate-900 focus:outline-none focus:border-[#0044b8]"
+                      className="mt-1.5 block w-full h-11 px-3 bg-white border border-slate-300 rounded-lg text-sm text-slate-900 focus:outline-none focus:border-[#102A5C]"
                     >
                       {KENYA_CITIES.map((city) => (
                         <option key={city.name} value={city.name}>
@@ -299,7 +299,7 @@ export function QuoteCalculator({
                       value={quoteInput.destinationArea}
                       onChange={(e) => updateField('destinationArea', e.target.value)}
                       placeholder="e.g. Kilimani, Argwings Kodhek"
-                      className="mt-1.5 block w-full h-11 px-3 bg-white border border-slate-300 rounded-lg text-sm text-slate-900 focus:outline-none focus:border-[#0044b8]"
+                      className="mt-1.5 block w-full h-11 px-3 bg-white border border-slate-300 rounded-lg text-sm text-slate-900 focus:outline-none focus:border-[#102A5C]"
                     />
                   </label>
                   <div className="flex flex-wrap gap-1.5">
@@ -310,7 +310,7 @@ export function QuoteCalculator({
                         onClick={() => updateField('destinationArea', area)}
                         className={`px-2 py-1 text-xs rounded border transition-colors cursor-pointer ${
                           quoteInput.destinationArea === area
-                            ? 'bg-[#0044b8] text-white border-[#0044b8]'
+                            ? 'bg-[#102A5C] text-white border-[#102A5C]'
                             : 'bg-white text-slate-600 border-slate-200 hover:border-slate-300'
                         }`}
                       >
@@ -339,14 +339,14 @@ export function QuoteCalculator({
                         onClick={() => updateField('propertySize', sizeKey)}
                         className={`p-3 rounded-lg border text-left transition-colors cursor-pointer ${
                           active
-                            ? 'bg-[#0044b8] text-white border-[#0044b8]'
+                            ? 'bg-[#102A5C] text-white border-[#102A5C]'
                             : 'bg-white text-slate-800 border-slate-200 hover:border-slate-300'
                         }`}
                       >
                         <div className="text-xs font-semibold">{meta.shortLabel}</div>
                         <div
                           className={`mt-1 text-[11px] font-mono tabular-nums ${
-                            active ? 'text-[#ff981a]' : 'text-slate-500'
+                            active ? 'text-[#FFB400]' : 'text-slate-500'
                           }`}
                         >
                           {meta.crew} crew
@@ -393,7 +393,7 @@ export function QuoteCalculator({
                         type="checkbox"
                         checked={quoteInput.hasElevatorOrigin}
                         onChange={(e) => updateField('hasElevatorOrigin', e.target.checked)}
-                        className="w-4 h-4 rounded border-slate-300 accent-[#0044b8]"
+                        className="w-4 h-4 rounded border-slate-300 accent-[#102A5C]"
                       />
                       Service Lift Available
                     </label>
@@ -443,7 +443,7 @@ export function QuoteCalculator({
                         type="checkbox"
                         checked={quoteInput.hasElevatorDest}
                         onChange={(e) => updateField('hasElevatorDest', e.target.checked)}
-                        className="w-4 h-4 rounded border-slate-300 accent-[#0044b8]"
+                        className="w-4 h-4 rounded border-slate-300 accent-[#102A5C]"
                       />
                       Service Lift Available
                     </label>
@@ -469,7 +469,7 @@ export function QuoteCalculator({
                         onClick={() => updateField('packingTier', tierKey)}
                         className={`p-4 rounded-lg border text-left transition-colors cursor-pointer ${
                           active
-                            ? 'bg-white border-[#0044b8] ring-1 ring-[#0044b8]'
+                            ? 'bg-white border-[#102A5C] ring-1 ring-[#102A5C]'
                             : 'bg-white border-slate-200 hover:border-slate-300'
                         }`}
                       >
@@ -477,7 +477,7 @@ export function QuoteCalculator({
                           <span className="text-xs font-semibold text-slate-900">
                             {meta.label}
                           </span>
-                          {active && <Check className="w-4 h-4 text-[#ea6400] shrink-0" />}
+                          {active && <Check className="w-4 h-4 text-[#D97706] shrink-0" />}
                         </div>
                         <p className="mt-1.5 text-xs text-slate-500 leading-relaxed">
                           {meta.description}
@@ -505,7 +505,7 @@ export function QuoteCalculator({
                         onClick={() => toggleExtraService(extra.key)}
                         className={`flex items-center justify-between p-3 rounded-lg border text-left transition-colors cursor-pointer ${
                           selected
-                            ? 'bg-orange-50/80 border-[#ea6400] text-slate-900'
+                            ? 'bg-amber-50/80 border-[#D97706] text-slate-900'
                             : 'bg-white border-slate-200 text-slate-700 hover:border-slate-300'
                         }`}
                       >
@@ -544,7 +544,7 @@ export function QuoteCalculator({
                   step={1}
                   value={quoteInput.storageDays}
                   onChange={(e) => updateField('storageDays', Number(e.target.value))}
-                  className="w-full accent-[#0044b8] cursor-pointer"
+                  className="w-full accent-[#102A5C] cursor-pointer"
                 />
               </div>
             </div>
@@ -552,10 +552,10 @@ export function QuoteCalculator({
 
           {/* Right Live Breakdown Card */}
           <div className="lg:col-span-5 lg:sticky lg:top-24">
-            <div className="bg-[#081e47] text-white rounded-xl p-6 sm:p-8 border border-[#0f2c63]">
-              <div className="flex items-center justify-between gap-4 pb-5 border-b border-slate-800">
+            <div className="bg-[#0B1426] text-white rounded-xl p-6 sm:p-8 border border-[#16284A]">
+              <div className="flex items-center justify-between gap-4 pb-5 border-b border-white/15">
                 <div>
-                  <p className="text-xs font-medium text-[#ff981a]">
+                  <p className="text-xs font-medium text-[#FFB400]">
                     Live Itemized Estimate
                   </p>
                   <p className="mt-1 text-sm text-slate-300">
@@ -652,7 +652,7 @@ export function QuoteCalculator({
                   <span className="text-sm font-medium text-slate-300">
                     Estimated Total
                   </span>
-                  <span className="font-display text-3xl sm:text-4xl font-bold font-mono tabular-nums text-[#ff981a]">
+                  <span className="font-display text-3xl sm:text-4xl font-bold font-mono tabular-nums text-[#FFB400]">
                     {formatKes(breakdown.estimatedTotalKes)}
                   </span>
                 </div>
@@ -666,7 +666,7 @@ export function QuoteCalculator({
                 <button
                   type="button"
                   onClick={() => onProceedToBooking(quoteInput, breakdown)}
-                  className="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 text-sm font-semibold text-[#081e47] bg-[#ff981a] rounded-lg hover:bg-[#ffaa3b] transition-colors cursor-pointer whitespace-nowrap"
+                  className="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 text-sm font-semibold text-[#0B1426] bg-[#FFB400] rounded-lg hover:bg-[#FFC233] transition-colors cursor-pointer whitespace-nowrap"
                 >
                   Book Move at This Rate
                   <ArrowRight className="w-4 h-4" />
@@ -676,7 +676,7 @@ export function QuoteCalculator({
                   type="button"
                   disabled={saving}
                   onClick={handleSaveQuote}
-                  className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 text-xs font-semibold text-white bg-[#0044b8] border border-[#0055d4] rounded-lg hover:bg-[#00338f] transition-colors cursor-pointer disabled:opacity-60 whitespace-nowrap"
+                  className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 text-xs font-semibold text-white bg-[#102A5C] border border-[#1D3E7A] rounded-lg hover:bg-[#0B1E44] transition-colors cursor-pointer disabled:opacity-60 whitespace-nowrap"
                 >
                   <BookmarkCheck className="w-4 h-4" />
                   {saving
@@ -703,7 +703,7 @@ export function QuoteCalculator({
               )}
 
               {saveError && (
-                <p className="mt-3 text-xs text-[#ff981a]">{saveError}</p>
+                <p className="mt-3 text-xs text-[#FFB400]">{saveError}</p>
               )}
             </div>
           </div>

@@ -62,7 +62,7 @@ export function BlogPages({
               <button
                 type="button"
                 onClick={() => onNavigatePath(`/blog/category/${activeArticle.categorySlug}`)}
-                className="font-semibold text-[#c24e00] hover:underline cursor-pointer"
+                className="font-semibold text-[#B45309] hover:underline cursor-pointer"
               >
                 {activeArticle.categoryName}
               </button>
@@ -95,7 +95,7 @@ export function BlogPages({
                   <ul className="pt-2 space-y-2 text-sm text-slate-700">
                     {sec.bullets.map((b) => (
                       <li key={b} className="flex items-start gap-2.5">
-                        <span className="font-mono text-[#c24e00] font-semibold">—</span>
+                        <span className="font-mono text-[#B45309] font-semibold">—</span>
                         <span>{b}</span>
                       </li>
                     ))}
@@ -158,7 +158,7 @@ export function BlogPages({
                 <button
                   type="button"
                   onClick={() => onNavigatePath('/quote')}
-                  className="inline-flex items-center gap-1.5 px-4 py-2.5 text-xs font-semibold text-white bg-[#0044b8] rounded-lg hover:bg-[#00338f] cursor-pointer"
+                  className="inline-flex items-center gap-1.5 px-4 py-2.5 text-xs font-semibold text-white bg-[#102A5C] rounded-lg hover:bg-[#0B1E44] cursor-pointer"
                 >
                   Instant Quote
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -202,7 +202,7 @@ export function BlogPages({
       <div className="max-w-7xl mx-auto space-y-8">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div className="max-w-2xl">
-            <p className="text-xs font-medium text-[#c24e00] mb-2">
+            <p className="text-xs font-medium text-[#B45309] mb-2">
               {activeCategory ? `Category · ${activeCategory.name}` : 'Relocation Knowledge Hub'}
             </p>
             <h1 className="font-display text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 [text-wrap:balance]">
@@ -222,7 +222,7 @@ export function BlogPages({
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
               placeholder="Search guides..."
-              className="w-full h-11 pl-9 pr-3 bg-white border border-slate-300 rounded-lg text-sm focus:outline-none focus:border-[#0044b8]"
+              className="w-full h-11 pl-9 pr-3 bg-white border border-slate-300 rounded-lg text-sm focus:outline-none focus:border-[#102A5C]"
             />
           </div>
         </div>
@@ -234,7 +234,7 @@ export function BlogPages({
             onClick={() => onNavigatePath('/blog')}
             className={`px-3 py-1.5 text-xs font-medium rounded-lg transition-colors whitespace-nowrap cursor-pointer ${
               !categorySlug
-                ? 'bg-[#0044b8] text-white'
+                ? 'bg-[#102A5C] text-white'
                 : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
             }`}
           >
@@ -247,7 +247,7 @@ export function BlogPages({
               onClick={() => onNavigatePath(`/blog/category/${cat.slug}`)}
               className={`px-3 py-1.5 text-xs font-medium rounded-lg transition-colors whitespace-nowrap cursor-pointer ${
                 categorySlug === cat.slug
-                  ? 'bg-[#0044b8] text-white'
+                  ? 'bg-[#102A5C] text-white'
                   : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
               }`}
             >
@@ -276,7 +276,7 @@ export function BlogPages({
                 setSearchTerm('');
                 onNavigatePath('/blog');
               }}
-              className="mt-2 px-4 py-2 text-xs font-semibold text-white bg-[#0044b8] rounded-lg hover:bg-[#00338f] cursor-pointer"
+              className="mt-2 px-4 py-2 text-xs font-semibold text-white bg-[#102A5C] rounded-lg hover:bg-[#0B1E44] cursor-pointer"
             >
               Browse All 20 Guides
             </button>
@@ -290,7 +290,7 @@ export function BlogPages({
               >
                 <div>
                   <div className="flex items-center gap-2 text-xs text-slate-500 mb-2.5">
-                    <span className="font-medium text-[#c24e00]">{article.categoryName}</span>
+                    <span className="font-medium text-[#B45309]">{article.categoryName}</span>
                     <span aria-hidden="true">·</span>
                     <span className="font-mono tabular-nums">{article.readTime}</span>
                   </div>
@@ -307,7 +307,7 @@ export function BlogPages({
                   <button
                     type="button"
                     onClick={() => onNavigatePath(`/blog/${article.slug}`)}
-                    className="inline-flex items-center gap-1 font-semibold text-slate-900 hover:text-[#0044b8] cursor-pointer"
+                    className="inline-flex items-center gap-1 font-semibold text-slate-900 hover:text-[#102A5C] cursor-pointer"
                   >
                     Read Guide
                     <ArrowRight className="w-3.5 h-3.5" />

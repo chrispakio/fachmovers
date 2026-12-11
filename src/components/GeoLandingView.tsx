@@ -45,7 +45,7 @@ export function GeoLandingView({
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
           <div className="lg:col-span-7 flex flex-col justify-between">
             <div>
-              <p className="text-xs font-medium text-[#c24e00] mb-2">
+              <p className="text-xs font-medium text-[#B45309] mb-2">
                 {page.regionLabel} · Dispatch Hub: {page.hubAssigned}
               </p>
               <h1 className="font-display text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 [text-wrap:balance]">
@@ -60,7 +60,7 @@ export function GeoLandingView({
               <button
                 type="button"
                 onClick={() => onStartQuote(preset)}
-                className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#0044b8] rounded-lg hover:bg-[#00338f] cursor-pointer"
+                className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#102A5C] rounded-lg hover:bg-[#0B1E44] cursor-pointer"
               >
                 Calculate Instant {page.originCity} Quote
                 <ArrowRight className="w-4 h-4" />
@@ -68,16 +68,16 @@ export function GeoLandingView({
               <button
                 type="button"
                 onClick={() => onBookNow(preset)}
-                className="px-5 py-3 text-sm font-semibold text-[#081e47] bg-[#ff981a] rounded-lg hover:bg-[#ffaa3b] cursor-pointer"
+                className="px-5 py-3 text-sm font-semibold text-[#0B1426] bg-[#FFB400] rounded-lg hover:bg-[#FFC233] cursor-pointer"
               >
                 Book Crew Now
               </button>
             </div>
           </div>
 
-          <div className="lg:col-span-5 bg-[#081e47] text-white rounded-xl p-6 sm:p-8 flex flex-col justify-between">
+          <div className="lg:col-span-5 bg-[#0B1426] text-white rounded-xl p-6 sm:p-8 flex flex-col justify-between">
             <div>
-              <div className="flex items-center gap-2 text-xs font-medium text-[#ff981a] mb-3">
+              <div className="flex items-center gap-2 text-xs font-medium text-[#FFB400] mb-3">
                 <MapPin className="w-4 h-4" />
                 Active Estates & Corridors Covered
               </div>
@@ -95,7 +95,7 @@ export function GeoLandingView({
 
             <div className="mt-6 pt-5 border-t border-white/15 flex items-center justify-between text-xs">
               <div className="flex items-center gap-2 text-slate-200 font-mono tabular-nums">
-                <Phone className="w-4 h-4 text-[#ff981a]" />
+                <Phone className="w-4 h-4 text-[#FFB400]" />
                 +254 704 440 831
               </div>
               <span className="text-slate-400">info@fachmovers.com</span>
@@ -112,7 +112,7 @@ export function GeoLandingView({
               key={h.title}
               className="bg-white border border-slate-200 rounded-xl p-6 flex items-start gap-3.5"
             >
-              <CheckCircle2 className="w-5 h-5 text-[#ea6400] shrink-0 mt-0.5" />
+              <CheckCircle2 className="w-5 h-5 text-[#D97706] shrink-0 mt-0.5" />
               <div>
                 <h3 className="text-sm font-semibold text-slate-900">{h.title}</h3>
                 <p className="mt-1.5 text-xs text-slate-600 leading-relaxed">{h.detail}</p>
@@ -177,7 +177,7 @@ export function GeoLandingView({
             <button
               type="button"
               onClick={() => onNavigatePath('/blog')}
-              className="font-semibold text-slate-900 hover:text-[#0044b8] cursor-pointer"
+              className="font-semibold text-slate-900 hover:text-[#102A5C] cursor-pointer"
             >
               Read Relocation Guides
             </button>

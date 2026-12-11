@@ -250,7 +250,7 @@ export function BookingFlow({
             <button
               type="button"
               onClick={() => onBookingComplete(confirmedBooking.bookingRef)}
-              className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#0044b8] rounded-lg hover:bg-[#00338f] transition-colors cursor-pointer"
+              className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#102A5C] rounded-lg hover:bg-[#0B1E44] transition-colors cursor-pointer"
             >
               Open Customer Dashboard
               <ArrowRight className="w-4 h-4" />
@@ -302,7 +302,7 @@ export function BookingFlow({
                 }}
                 className={`px-3 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap ${
                   step === s.id
-                    ? 'bg-[#0044b8] text-white'
+                    ? 'bg-[#102A5C] text-white'
                     : step > s.id
                       ? 'text-slate-900 hover:bg-slate-100 cursor-pointer'
                       : 'text-slate-400 cursor-default'
@@ -448,7 +448,7 @@ export function BookingFlow({
                         onClick={() => setHubAssigned(hub.name)}
                         className={`p-3.5 rounded-lg border text-left transition-colors cursor-pointer ${
                           hubAssigned === hub.name
-                            ? 'border-[#0044b8] bg-blue-50/50 ring-1 ring-[#0044b8]'
+                            ? 'border-[#102A5C] bg-blue-50/50 ring-1 ring-[#102A5C]'
                             : 'border-slate-200 hover:border-slate-300'
                         }`}
                       >
@@ -457,7 +457,7 @@ export function BookingFlow({
                             {hub.name}
                           </span>
                           {hubAssigned === hub.name && (
-                            <Check className="w-3.5 h-3.5 text-[#ea6400]" />
+                            <Check className="w-3.5 h-3.5 text-[#D97706]" />
                           )}
                         </div>
                         <p className="mt-0.5 text-[11px] text-slate-500">{hub.address}</p>
@@ -472,7 +472,7 @@ export function BookingFlow({
                     onClick={() => {
                       if (validateStep1()) setStep(2);
                     }}
-                    className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#0044b8] rounded-lg hover:bg-[#00338f] transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#102A5C] rounded-lg hover:bg-[#0B1E44] transition-colors cursor-pointer"
                   >
                     Continue to Schedule
                     <ArrowRight className="w-4 h-4" />
@@ -539,7 +539,7 @@ export function BookingFlow({
                         onClick={() => setTimeWindow(win)}
                         className={`p-3.5 rounded-lg border text-left transition-colors cursor-pointer ${
                           timeWindow === win
-                            ? 'border-[#0044b8] bg-[#0044b8] text-white'
+                            ? 'border-[#102A5C] bg-[#102A5C] text-white'
                             : 'border-slate-200 bg-white text-slate-800 hover:border-slate-300'
                         }`}
                       >
@@ -577,7 +577,7 @@ export function BookingFlow({
                     onClick={() => {
                       if (validateStep2()) setStep(3);
                     }}
-                    className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#0044b8] rounded-lg hover:bg-[#00338f] transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#102A5C] rounded-lg hover:bg-[#0B1E44] transition-colors cursor-pointer"
                   >
                     Continue to Inventory
                     <ArrowRight className="w-4 h-4" />
@@ -638,7 +638,7 @@ export function BookingFlow({
                   <button
                     type="button"
                     onClick={addDraftItem}
-                    className="sm:col-span-2 h-10 inline-flex items-center justify-center gap-1 bg-[#0044b8] text-white text-xs font-semibold rounded-lg hover:bg-[#00338f] cursor-pointer"
+                    className="sm:col-span-2 h-10 inline-flex items-center justify-center gap-1 bg-[#102A5C] text-white text-xs font-semibold rounded-lg hover:bg-[#0B1E44] cursor-pointer"
                   >
                     <Plus className="w-3.5 h-3.5" />
                     Add
@@ -648,7 +648,7 @@ export function BookingFlow({
                       type="checkbox"
                       checked={newItemFragile}
                       onChange={(e) => setNewItemFragile(e.target.checked)}
-                      className="w-4 h-4 accent-[#0044b8]"
+                      className="w-4 h-4 accent-[#102A5C]"
                     />
                     Mark as fragile (requires bubble-crating & top-load placement)
                   </label>
@@ -673,7 +673,7 @@ export function BookingFlow({
                           {item.fragile && (
                             <>
                               <span className="text-slate-400 mx-2">·</span>
-                              <span className="font-medium text-[#c24e00]">Fragile</span>
+                              <span className="font-medium text-[#B45309]">Fragile</span>
                             </>
                           )}
                         </div>
@@ -706,7 +706,7 @@ export function BookingFlow({
                   <button
                     type="button"
                     onClick={() => setStep(4)}
-                    className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#0044b8] rounded-lg hover:bg-[#00338f] transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#102A5C] rounded-lg hover:bg-[#0B1E44] transition-colors cursor-pointer"
                   >
                     Continue to Confirmation
                     <ArrowRight className="w-4 h-4" />
@@ -774,7 +774,7 @@ export function BookingFlow({
                       onClick={() => setPaymentMode('deposit_lock')}
                       className={`p-4 rounded-lg border text-left transition-colors cursor-pointer ${
                         paymentMode === 'deposit_lock'
-                          ? 'border-[#0044b8] bg-blue-50/50 ring-1 ring-[#0044b8]'
+                          ? 'border-[#102A5C] bg-blue-50/50 ring-1 ring-[#102A5C]'
                           : 'border-slate-200 hover:border-slate-300'
                       }`}
                     >
@@ -783,7 +783,7 @@ export function BookingFlow({
                           Priority Crew Slot Lock (20% Deposit)
                         </span>
                         {paymentMode === 'deposit_lock' && (
-                          <Check className="w-4 h-4 text-[#ea6400]" />
+                          <Check className="w-4 h-4 text-[#D97706]" />
                         )}
                       </div>
                       <p className="mt-1 text-xs text-slate-500 font-mono tabular-nums">
@@ -796,7 +796,7 @@ export function BookingFlow({
                       onClick={() => setPaymentMode('survey_first')}
                       className={`p-4 rounded-lg border text-left transition-colors cursor-pointer ${
                         paymentMode === 'survey_first'
-                          ? 'border-[#0044b8] bg-blue-50/50 ring-1 ring-[#0044b8]'
+                          ? 'border-[#102A5C] bg-blue-50/50 ring-1 ring-[#102A5C]'
                           : 'border-slate-200 hover:border-slate-300'
                       }`}
                     >
@@ -805,7 +805,7 @@ export function BookingFlow({
                           Book Virtual / On-Site Survey First
                         </span>
                         {paymentMode === 'survey_first' && (
-                          <Check className="w-4 h-4 text-[#ea6400]" />
+                          <Check className="w-4 h-4 text-[#D97706]" />
                         )}
                       </div>
                       <p className="mt-1 text-xs text-slate-500 font-mono tabular-nums">
@@ -827,7 +827,7 @@ export function BookingFlow({
                     type="button"
                     disabled={submitting}
                     onClick={handleConfirmBooking}
-                    className="inline-flex items-center gap-2 px-6 py-3.5 text-sm font-semibold text-[#081e47] bg-[#ff981a] rounded-lg hover:bg-[#ffaa3b] transition-colors cursor-pointer disabled:opacity-60"
+                    className="inline-flex items-center gap-2 px-6 py-3.5 text-sm font-semibold text-[#0B1426] bg-[#FFB400] rounded-lg hover:bg-[#FFC233] transition-colors cursor-pointer disabled:opacity-60"
                   >
                     <ShieldCheck className="w-4 h-4" />
                     {submitting
@@ -844,7 +844,7 @@ export function BookingFlow({
           {/* Right Sticky Summary Rail */}
           <aside className="lg:col-span-4 bg-white border border-slate-200 rounded-xl p-6 space-y-5 lg:sticky lg:top-24">
             <div className="pb-4 border-b border-slate-200">
-              <p className="text-xs font-medium text-[#c24e00]">Booking Summary</p>
+              <p className="text-xs font-medium text-[#B45309]">Booking Summary</p>
               <p className="mt-1 text-sm font-semibold text-slate-900">
                 {PROPERTY_SIZE_META[quoteInput.propertySize].label}
               </p>

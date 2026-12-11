@@ -4,12 +4,12 @@
   --font-display: "Bricolage Grotesque", system-ui, sans-serif;
   --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, monospace;
-  --color-fach-blue: #0044b8;
-  --color-fach-blue-dark: #00338f;
-  --color-fach-navy: #081e47;
-  --color-fach-orange: #ea6400;
-  --color-fach-orange-bright: #ff981a;
-  --color-fach-orange-ink: #c24e00;
+  --color-fach-blue: #102A5C;
+  --color-fach-blue-dark: #0B1E44;
+  --color-fach-navy: #0B1426;
+  --color-fach-gold: #FFB400;
+  --color-fach-gold-hover: #FFC233;
+  --color-fach-gold-ink: #B45309;
 }
 
 @layer base {

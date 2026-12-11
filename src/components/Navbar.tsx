@@ -29,7 +29,7 @@ export function Navbar({ currentPath, user, onNavigatePath }: NavbarProps) {
           type="button"
           onClick={() => go('/')}
           aria-label="Fach Movers & Logistics Ltd Home"
-          className="flex items-center shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0044b8] rounded"
+          className="flex items-center shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#102A5C] rounded"
         >
           <img
             src="/assets/aistudio/FACH-MOVERS-LOGO_57529f48.png"
@@ -48,8 +48,8 @@ export function Navbar({ currentPath, user, onNavigatePath }: NavbarProps) {
             onClick={() => go('/services')}
             className={`transition-colors whitespace-nowrap shrink-0 cursor-pointer py-1 border-b-2 ${
               isServicesActive
-                ? 'text-[#0044b8] font-semibold border-[#ea6400]'
-                : 'border-transparent hover:text-[#0044b8] hover:border-slate-300'
+                ? 'text-[#102A5C] font-semibold border-[#FFB400]'
+                : 'border-transparent hover:text-[#102A5C] hover:border-slate-300'
             }`}
           >
             Services
@@ -59,8 +59,8 @@ export function Navbar({ currentPath, user, onNavigatePath }: NavbarProps) {
             onClick={() => go('/pricing')}
             className={`transition-colors whitespace-nowrap shrink-0 cursor-pointer py-1 border-b-2 ${
               isPricingActive
-                ? 'text-[#0044b8] font-semibold border-[#ea6400]'
-                : 'border-transparent hover:text-[#0044b8] hover:border-slate-300'
+                ? 'text-[#102A5C] font-semibold border-[#FFB400]'
+                : 'border-transparent hover:text-[#102A5C] hover:border-slate-300'
             }`}
           >
             Pricing
@@ -70,8 +70,8 @@ export function Navbar({ currentPath, user, onNavigatePath }: NavbarProps) {
             onClick={() => go('/blog')}
             className={`transition-colors whitespace-nowrap shrink-0 cursor-pointer py-1 border-b-2 ${
               isBlogActive
-                ? 'text-[#0044b8] font-semibold border-[#ea6400]'
-                : 'border-transparent hover:text-[#0044b8] hover:border-slate-300'
+                ? 'text-[#102A5C] font-semibold border-[#FFB400]'
+                : 'border-transparent hover:text-[#102A5C] hover:border-slate-300'
             }`}
           >
             Guides
@@ -81,8 +81,8 @@ export function Navbar({ currentPath, user, onNavigatePath }: NavbarProps) {
             onClick={() => go('/dashboard')}
             className={`transition-colors whitespace-nowrap shrink-0 cursor-pointer py-1 border-b-2 ${
               isDashboardActive
-                ? 'text-[#0044b8] font-semibold border-[#ea6400]'
-                : 'border-transparent hover:text-[#0044b8] hover:border-slate-300'
+                ? 'text-[#102A5C] font-semibold border-[#FFB400]'
+                : 'border-transparent hover:text-[#102A5C] hover:border-slate-300'
             }`}
           >
             {user ? 'Customer Dashboard' : 'Dashboard'}
@@ -94,7 +94,7 @@ export function Navbar({ currentPath, user, onNavigatePath }: NavbarProps) {
           <button
             type="button"
             onClick={() => go('/book')}
-            className="hidden sm:inline-flex items-center justify-center px-4 py-2 text-xs font-semibold text-white bg-[#0044b8] rounded-lg hover:bg-[#00338f] transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0044b8]"
+            className="hidden sm:inline-flex items-center justify-center px-4 py-2 text-xs font-semibold text-[#0B1426] bg-[#FFB400] rounded-lg hover:bg-[#FFC233] transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#102A5C]"
           >
             Book a Move
           </button>
@@ -143,7 +143,7 @@ export function Navbar({ currentPath, user, onNavigatePath }: NavbarProps) {
             <button
               type="button"
               onClick={() => go('/book')}
-              className="w-full px-4 py-3 text-sm font-semibold text-white bg-[#0044b8] rounded-lg hover:bg-[#00338f] transition-colors cursor-pointer"
+              className="w-full px-4 py-3 text-sm font-semibold text-[#0B1426] bg-[#FFB400] rounded-lg hover:bg-[#FFC233] transition-colors cursor-pointer"
             >
               Book a Move
             </button>

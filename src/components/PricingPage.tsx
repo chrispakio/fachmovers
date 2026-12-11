@@ -26,7 +26,7 @@ export function PricingPage({ onOpenCalculator, onBookDirect }: PricingPageProps
       <div className="max-w-7xl mx-auto space-y-14">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div className="max-w-2xl">
-            <p className="text-xs font-medium text-[#c24e00] mb-2">
+            <p className="text-xs font-medium text-[#B45309] mb-2">
               Transparent Rate Card · 2026
             </p>
             <h1 className="font-display text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 [text-wrap:balance]">
@@ -39,7 +39,7 @@ export function PricingPage({ onOpenCalculator, onBookDirect }: PricingPageProps
           <button
             type="button"
             onClick={() => onOpenCalculator()}
-            className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#0044b8] rounded-lg hover:bg-[#00338f] transition-colors cursor-pointer self-start shrink-0"
+            className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#102A5C] rounded-lg hover:bg-[#0B1E44] transition-colors cursor-pointer self-start shrink-0"
           >
             Open Interactive Calculator
             <ArrowRight className="w-4 h-4" />
@@ -89,7 +89,7 @@ export function PricingPage({ onOpenCalculator, onBookDirect }: PricingPageProps
                         <button
                           type="button"
                           onClick={() => onOpenCalculator(sizeKey, svc)}
-                          className="font-semibold text-[#c24e00] hover:text-[#ea6400] cursor-pointer"
+                          className="font-semibold text-[#B45309] hover:text-[#D97706] cursor-pointer"
                         >
                           Customize
                         </button>
@@ -150,7 +150,7 @@ export function PricingPage({ onOpenCalculator, onBookDirect }: PricingPageProps
               className="bg-white border border-slate-200 rounded-xl p-6 flex flex-col justify-between"
             >
               <div>
-                <p className="text-xs text-[#c24e00] font-medium">{plan.audience}</p>
+                <p className="text-xs text-[#B45309] font-medium">{plan.audience}</p>
                 <h3 className="mt-1 font-display text-xl font-bold text-slate-900">
                   {PACKING_TIER_META[plan.tier].label}
                 </h3>
